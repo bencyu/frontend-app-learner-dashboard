@@ -6,15 +6,11 @@ import { reduxHooks } from 'hooks';
 import CourseCardBanners from '.';
 
 jest.mock('./CourseBanner', () => jest.fn(() => <div>CourseBanner</div>));
-jest.mock('./CertificateBanner', () => jest.fn(() => <div>CertificateBanner</div>));
-jest.mock('./CreditBanner', () => jest.fn(() => <div>CreditBanner</div>));
 jest.mock('./EntitlementBanner', () => jest.fn(() => <div>EntitlementBanner</div>));
 jest.mock('./RelatedProgramsBanner', () => jest.fn(() => <div>RelatedProgramsBanner</div>));
 
 const mockedComponents = [
   'CourseBanner',
-  'CertificateBanner',
-  'CreditBanner',
   'EntitlementBanner',
   'RelatedProgramsBanner',
 ];
