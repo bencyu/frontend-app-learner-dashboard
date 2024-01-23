@@ -13,8 +13,6 @@ export const filterOrder = [
   FilterKeys.inProgress,
   FilterKeys.notStarted,
   FilterKeys.done,
-  FilterKeys.notEnrolled,
-  FilterKeys.upgraded,
 ];
 
 export const FilterForm = ({
