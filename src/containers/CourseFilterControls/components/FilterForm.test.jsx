@@ -51,4 +51,12 @@ describe('FilterForm', () => {
     renderComponent();
     expect(screen.getByText(/course status/i)).toBeInTheDocument();
   });
+
+  test('filterOrder', () => {
+    expect(filterOrder).toEqual([
+      FilterKeys.inProgress,
+      FilterKeys.notStarted,
+      FilterKeys.done,
+    ]);
+  });
 });
